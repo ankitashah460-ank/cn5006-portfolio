@@ -1,0 +1,19 @@
+{
+  "name": "week-4",
+  "version": "1.0.0",
+  "description": "application to create rest apis",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "urls"
+  ],
+  "author": "Ankita",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "week-8",
+  "version": "1.0.0",
+  "description": "learning to use mongoose to add data via code to mongoDB",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mongoose",
+    "mongoDB"
+  ],
+  "author": "Ankita",
+  "license": "ISC",
+  "dependencies": {
+    "mangodb": "^1.0.0",
+    "mongoose": "^8.20.0"
+  }
+}
